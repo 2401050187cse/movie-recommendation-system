@@ -1,0 +1,51 @@
+# Python virtual environment
+.venv/
+venv/
+env/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Raw datasets
+data/raw/*
+
+# Processed datasets
+data/processed/*
+
+# Generated large model files
+project/models/*.npz
+project/models/*.pkl
+project/models/*.joblib
+
+# Model backups
+project/models_backup/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Testing cache
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Logs and temporary files
+*.log
+*.tmp
+# Generated popularity data
+project/models/popular_movies.csv
