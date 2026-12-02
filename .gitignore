@@ -49,3 +49,6 @@ htmlcov/
 *.tmp
 # Generated popularity data
 project/models/popular_movies.csv
+
+# Unnamed screenshots
+screenshots/tasks/WhatsApp Image*.jpeg
